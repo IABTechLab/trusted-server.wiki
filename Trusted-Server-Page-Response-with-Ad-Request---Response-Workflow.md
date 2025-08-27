@@ -3,7 +3,7 @@ This is v0.2 of a high level overview of how Trusted Server fits into an otherwi
 
 Mermaid Syntax to edit: 
 
-sequenceDiagram
+      sequenceDiagram
       participant Browser
       participant TrustedServer as Trusted Server
       participant Prebid as Prebid Server
