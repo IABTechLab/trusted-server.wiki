@@ -1,9 +1,8 @@
-This is v0.2 of a high level overview of how Trusted Server fits into an otherwise standard prebid + GAM ad workflow
+This is v0.2 of a high level overview of how Trusted Server fits into an otherwise standard prebid + GAM ad workflow (GH will compress so download instead)
 <img width="3840" height="1282" alt="Mermaid Page and Ads Workflow 8-27" src="https://github.com/user-attachments/assets/3aac3168-dfbe-4e88-8070-091b5cbe02e5" />
 
 Mermaid Syntax to edit: 
 
-` 
 sequenceDiagram
       participant Browser
       participant TrustedServer as Trusted Server
