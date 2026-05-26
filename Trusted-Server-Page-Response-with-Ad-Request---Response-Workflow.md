@@ -57,7 +57,7 @@ Mermaid Syntax to edit:
 
           Note over TrustedServer: Construct GAM request with original targeting params: ALL prebid key-values hb_* Synthetic ID as ppid, then apply permutive segments to cust_params for targeting
 
-          TrustedServer->>GAM: GET /gampad/ads?iu=/88059007/autoblog/reviews&cust_params=hb_pb%3D2.50%26hb_bidder%3Drubicon%26hb_size%3D728x90%26channel%3Dweb%26permutive%3D129627%2C137412%2C138272&ppid=arenaGroup-syntheticID&correlator=12345&url=https://www.autoblog.com/article
+          TrustedServer->>GAM: GET /gampad/ads?iu=/88059007/prospecta/reviews&cust_params=hb_pb%3D2.50%26hb_bidder%3Drubicon%26hb_size%3D728x90%26channel%3Dweb%26permutive%3D129627%2C137412%2C138272&ppid=arenaGroup-syntheticID&correlator=12345&url=https://www.prospecta.com/article
 
           Note over GAM: GAMs decisioning: Compare prebid winners vs direct-sold line items and apply yield optimization with permutive audience targeting. Check frequency caps and verify targeting match, then return highest rev option
 
